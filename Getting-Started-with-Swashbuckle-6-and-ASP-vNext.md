@@ -23,9 +23,9 @@ Within Startup.cs:
 
 In public void ConfigureServices(IServiceCollection services):
 
-    **services.AddSwaggerGen();**
+    services.AddSwaggerGen();
 
 In public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
 
-**     app.UseSwaggerUi();**
-     **app.UseSwaggerGen();**
+     app.UseSwaggerUi();
+     app.UseSwaggerGen();
