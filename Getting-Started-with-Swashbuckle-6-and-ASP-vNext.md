@@ -20,9 +20,12 @@ Within project.json:
           },
 
 Within Startup.cs:
+
 In public void ConfigureServices(IServiceCollection services):
+
     **services.AddSwaggerGen();**
 
 In public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
+
 **     app.UseSwaggerUi();**
      **app.UseSwaggerGen();**
