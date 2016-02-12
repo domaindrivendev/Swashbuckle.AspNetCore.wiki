@@ -1,9 +1,8 @@
 At a minimum, you'll need the following to get started...
 
-Within project.json:
+Within project.json (note this is just a picture of mine, the three Swashbuckle lines are definitely required):
 
           "dependencies": {
-            "Microsoft.ApplicationInsights.AspNet": "1.0.0-rc1-update2",
             "Microsoft.AspNet.IISPlatformHandler": "1.0.0-rc1-final",
             "Microsoft.AspNet.Mvc": "6.0.0-rc1-final",
             "Microsoft.AspNet.Server.Kestrel": "1.0.0-rc1-final",
