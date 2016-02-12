@@ -1,6 +1,7 @@
 At a minimum, you'll need the following to get started...
 
 Within project.json:
+
           "dependencies": {
             "Microsoft.ApplicationInsights.AspNet": "1.0.0-rc1-update2",
             "Microsoft.AspNet.IISPlatformHandler": "1.0.0-rc1-final",
