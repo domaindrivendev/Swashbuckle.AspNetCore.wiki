@@ -1,6 +1,6 @@
 At a minimum, you'll need the following to get started...
 
-Within project.json (note this is just a picture of mine, the three Swashbuckle lines are definitely required):
+**Within project.json (note this is just a picture of mine, the three Swashbuckle lines are definitely required):**
 
           "dependencies": {
             "Microsoft.AspNet.IISPlatformHandler": "1.0.0-rc1-final",
@@ -17,7 +17,7 @@ Within project.json (note this is just a picture of mine, the three Swashbuckle 
             "Swashbuckle.SwaggerUi": "6.0.0-rc1-final"
           },
 
-Within Startup.cs:
+**Within Startup.cs:**
 
 In public void ConfigureServices(IServiceCollection services):
 
