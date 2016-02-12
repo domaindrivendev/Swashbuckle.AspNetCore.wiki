@@ -13,7 +13,6 @@ Within project.json:
             "Microsoft.Extensions.Logging": "1.0.0-rc1-final",
             "Microsoft.Extensions.Logging.Console": "1.0.0-rc1-final",
             "Microsoft.Extensions.Logging.Debug": "1.0.0-rc1-final",
-            "SDSForumDataAccess5": "1.0.0-*",
             "Swashbuckle": "6.0.0-rc1-final",
             "Swashbuckle.SwaggerGen": "6.0.0-rc1-final",
             "Swashbuckle.SwaggerUi": "6.0.0-rc1-final"
