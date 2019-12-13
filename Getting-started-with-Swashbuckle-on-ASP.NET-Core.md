@@ -16,5 +16,5 @@ In _public void ConfigureServices(IServiceCollection services)_:
 
 In _public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)_:
 
-     app.UseSwaggerUi();
-     app.UseSwaggerGen();
+     app.UseSwagger();
+     app.UseSwaggerUI();
