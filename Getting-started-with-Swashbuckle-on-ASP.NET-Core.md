@@ -11,10 +11,12 @@ At a minimum, you'll need the following to get started...
 **Within Startup.cs:**
 
 In _public void ConfigureServices(IServiceCollection services)_:
-
+```cs
     services.AddSwaggerGen();
+```
 
 In _public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)_:
-
-     app.UseSwagger();
-     app.UseSwaggerUI();
+```cs
+    app.UseSwagger();
+    app.UseSwaggerUI();
+```
