@@ -1,1 +1,1 @@
-Welcome to the Ahoy wiki!
+Welcome to the Swashbuckle.AspNetCore wiki!
